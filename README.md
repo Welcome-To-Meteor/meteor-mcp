@@ -1,3 +1,5 @@
+> **Moved.** This documentation now lives in [Welcome-To-Meteor/meteor-ia](https://github.com/Welcome-To-Meteor/meteor-ia/tree/main/mcp), together with the TypeScript and Python SDKs, the CLI and the Claude Code plugin. This repository is archived and no longer updated.
+
 # Meteor IA MCP server
 
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for **Meteor IA**: the official WhatsApp Business API, a CRM and AI agents (Mets) in one workspace.
